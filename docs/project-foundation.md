@@ -1,5 +1,8 @@
-# Game Graphics Workshop — Living project foundation
-Updated 2026-11-28 | W01 foundation | Direction subject to revision
+# Game Asset Workshop — Living project foundation
+Updated 2026-12-27 | Expanded asset foundation | Direction subject to revision
+
+## Approved scope update — 2026-12-27
+Game Asset Workshop is the approved project identity; repository rename is user-managed. Expand the Goal Box to lightweight game graphics and audio, with character voice production and AI-composed procedural music as approved development paths. See [Audio production foundation](audio-production-foundation.md) for authoritative audio requirements and A01–A04/M01–M03 gates. Existing graphics history and verified capabilities remain intact; further 3D work is deferred in favor of the new direction. The older graphics roadmap below is retained as historical context, not an active requirement to complete before audio research.
 
 ## Goal Box
 Primary objective: reduce friction between human intent and attractive, consistent, reusable 2D game graphics. Enable human–AI collaboration through established browser tools, reusable assets, deterministic geometry and generative imagery where useful.
@@ -26,7 +29,9 @@ Guardrails: not a general-purpose 3D modeler, illustration suite or game engine.
 | Animation Studio | Individual image frames, alignment, onion skin, playback and export | Existing donor; retain non-3D workflow |
 | Scene Editor | Layered scenes, hotspots, editable projects, placement JSON, reusable visual locations | Existing donor; retain semantics, evaluate enhancements |
 | Asset Library | Reusable models, components and artwork with provenance | Proposed; evaluate Kenney, Quaternius and other packs |
-| Sound Studio | Game audio creation/editing | Future consideration; not committed scope |
+| Voice Studio | Record, transform, preset and export character dialogue | Approved; A01 proposed |
+| Music production | AI composition and lightweight procedural playback | Approved research; dedicated studio conditional |
+| Sound effects | Other game audio | Future consideration |
 
 ## Development history and evidence
 - Sprite Factory baseline: main image load, processing, WebP export and offline reload passed; individual animation loading, alignment, onion skin and speed passed. Offline subsequently deprioritized. Existing scene editor separates editable project files from game placement JSON; preserve that distinction.
