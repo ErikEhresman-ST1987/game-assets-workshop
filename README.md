@@ -2,9 +2,9 @@
 
 Browser-based lightweight game graphics and audio production, optimized for iPad and human–AI collaboration.
 
-[Open workshop](https://erikehresman-st1987.github.io/game-graphics-workshop/)
+[Open workshop](https://erikehresman-st1987.github.io/game-assets-workshop/)
 
-Repository rename is pending user action; existing workshop URL remains unchanged until then.
+Repository renamed to game-assets-workshop.
 
 ## Development reference
 - [Approved audio production foundation](docs/audio-production-foundation.md) — character voices and AI-composed procedural music.
@@ -14,6 +14,7 @@ Repository rename is pending user action; existing workshop URL remains unchange
 ## Current structure
 - `index.html`: W01 workshop launcher.
 - `model-renderer/index.html`: R02a Model Rendering Studio, adapted from MIT glb2sprite.
+- `voice-studio/index.html`: A01 Voice Studio.
 - `docs/`: living development documentation.
 
-W01 navigation and R03a fox project restoration were verified. Audio development is approved but not implemented. Sprite Factory remains independent and is the source of reusable parts. Planned studios are not implemented yet.
+W01 navigation and R03a fox project restoration were verified. A01 Voice Studio passed all nine physical iPad acceptance checks; voice transformation is next. Sprite Factory remains independent and is the source of reusable parts. Planned studios are not implemented yet.
