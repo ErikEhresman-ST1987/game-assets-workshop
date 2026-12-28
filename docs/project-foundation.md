@@ -62,3 +62,6 @@ User verified project creation and all five restoration checks: model restored w
 
 ## A01 implementation — 2026-12-27
 Native Voice Studio at `voice-studio/index.html` and A01 launcher identity/link committed. Records via getUserMedia/MediaRecorder, requests mono and 32 kbps (browser may override), prefers audio/mp4 then WebM/Opus, imports audio, previews, displays duration/size/type, exports original bytes via blob download. No upload, dependencies, effects or transcoding. Clips are session-only; export before replacement/closing. Source readback confirms studio, launcher and return links and preserved renderer link. Physical Safari recording, permission denial, playback, actual export and renderer regression remain pending; no runtime test claimed. A02 waits for A01 acceptance.
+
+## A01 acceptance — 2026-12-27
+All nine user iPad checks passed: A01 identity, studio launch, microphone, clear playback, second recording, playable export, reimport/playback, return navigation, existing renderer. Physical acceptance confirms deployed behavior; supersedes pending status. Actual bitrate/codec and permission denial not independently measured. A01 accepted. A02 bounded voice transformation comparison next, subject to approval. Repository renamed game-assets-workshop.
